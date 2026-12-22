@@ -4,7 +4,7 @@
   "wasmSha256": "ae7b75c43f20759e53f77b64ba999ca4cb2c3390be1756444a3f10339485d99b",
   "wasmSize": 1208426,
   "buildKey": "ae7b75c43f20",
-  "time": 1797167891707,
+  "time": 1797944299847,
   "offsets": {
     "GAME_INNER": 8,
     "PLAYER_STRIDE": 632,
@@ -56,6 +56,88 @@
     "WEAPON_TABLE_STRIDE": 208,
     "WEAPON_AUTO_OFF": 203
   },
+  "weapons": [
+    {
+      "id": 0,
+      "name": "Eggk47",
+      "displayName": "EggK-47",
+      "range": 20,
+      "speed": 1.5,
+      "spreadMin": 0.03,
+      "spreadMax": 0.15,
+      "auto": true
+    },
+    {
+      "id": 1,
+      "name": "DozenGauge",
+      "displayName": "Dozen Gauge",
+      "range": 8,
+      "speed": 1,
+      "spreadMin": 0.13,
+      "spreadMax": 0.16,
+      "auto": false
+    },
+    {
+      "id": 2,
+      "name": "CSG1",
+      "displayName": "CSG-1",
+      "range": 50,
+      "speed": 1.75,
+      "spreadMin": 0.004,
+      "spreadMax": 0.3,
+      "auto": false
+    },
+    {
+      "id": 3,
+      "name": "Cluck9mm",
+      "displayName": "Cluck 9mm",
+      "range": 15,
+      "speed": 1,
+      "spreadMin": 0.035,
+      "spreadMax": 0.15,
+      "auto": false
+    },
+    {
+      "id": 4,
+      "name": "RPEGG",
+      "displayName": "RPEGG",
+      "range": 45,
+      "speed": 0.4,
+      "spreadMin": 0.015,
+      "spreadMax": 0.3,
+      "auto": false
+    },
+    {
+      "id": 5,
+      "name": "SMG",
+      "displayName": "SMEGG",
+      "range": 20,
+      "speed": 1.25,
+      "spreadMin": 0.06,
+      "spreadMax": 0.19,
+      "auto": true
+    },
+    {
+      "id": 6,
+      "name": "M24",
+      "displayName": "M2DZ",
+      "range": 60,
+      "speed": 2,
+      "spreadMin": 0,
+      "spreadMax": 0.35,
+      "auto": false
+    },
+    {
+      "id": 7,
+      "name": "AUG",
+      "displayName": "TriHard",
+      "range": 20,
+      "speed": 1.5,
+      "spreadMin": 0.03,
+      "spreadMax": 0.15,
+      "auto": false
+    }
+  ],
   "patches": {
     "occlusionCulling": {
       "offset": 918481,
@@ -140,6 +222,7 @@
     "missingOffsets": [],
     "resolvedPatches": 4,
     "totalPatches": 4,
-    "missingPatches": []
+    "missingPatches": [],
+    "weaponsCount": 8
   }
 }
