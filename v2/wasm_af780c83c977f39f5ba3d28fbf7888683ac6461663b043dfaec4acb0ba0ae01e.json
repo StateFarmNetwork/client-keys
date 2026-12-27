@@ -4,10 +4,23 @@
   "wasmSha256": "af780c83c977f39f5ba3d28fbf7888683ac6461663b043dfaec4acb0ba0ae01e",
   "wasmSize": 1338636,
   "buildKey": "af780c83c977",
-  "time": 1798349204608,
+  "time": 1798379911595,
   "offsets": {
     "GAME_INNER": 8,
+    "PLAYER_STRIDE": 632,
+    "PLAYER_SLOT_TAG": 604,
+    "PLAYERS_PTR": 612,
+    "PLAYERS_LEN": 616,
+    "PLAYER_STATE_PTR": 600,
+    "PLAYER_STATE_IDX": 572,
+    "STATE_STRIDE": 96,
+    "STATE_KEYS": 72,
+    "STATE_MOVE_PACKED": 92,
+    "STATE_PENDING": 95,
+    "GAME_GRENADE_POWER": 3512,
+    "GAME_GRENADE_TAG": 3504,
     "PLAYER_SEED": 400,
+    "WEAPON_SPREAD": 24,
     "PLAYER_YAW": 280,
     "PLAYER_PITCH": 288,
     "PLAYER_SCALE": 336,
@@ -29,9 +42,28 @@
     "GAME_MOVE_PACKED": 3835,
     "GAME_SIM_MOVE_PACKED": 735,
     "GAME_MOUSE_INVERT": 3528,
+    "GAME_FIRE_TAG": 208,
+    "GAME_FIRE_YAW": 216,
+    "GAME_FIRE_PITCH": 224,
+    "GAME_FIRE_TS": 568,
+    "PLAYER_SHOOTING": 624,
+    "GAME_CONTROL_KEYS": 704,
+    "GAME_LAST_NOW_TAG": 3472,
+    "GAME_LAST_NOW": 3480,
+    "GAME_ACCUM": 4504,
+    "PLAYER_SHOT_CD": 344,
+    "PLAYER_GRENADE_POWER": 392,
+    "PLAYER_GRENADE_CD": 376,
+    "GAME_VISUALS_PTR": 4928,
+    "GAME_VISUALS_LEN": 4932,
+    "VISUAL_STRIDE": 60,
+    "VISUAL_BOB_INTENSITY": 28,
     "WEAPON_TABLE_ADDR": 1112216,
     "WEAPON_TABLE_STRIDE": 208,
     "WEAPON_AUTO_OFF": 203
+  },
+  "sentinels": {
+    "PLAYER_SLOT_TAG_EMPTY": -2147483648
   },
   "weapons": [
     {
@@ -147,44 +179,60 @@
         }
       ]
     },
-    "nativeRay": null,
-    "wasmPerspective": null
+    "nativeRay": {
+      "rayFunction": 223,
+      "releaseFunction": 1288,
+      "releaseAlign": 1,
+      "gameMapOffset": 416,
+      "scratchBytes": 176
+    },
+    "wasmPerspective": {
+      "globalSectionOffset": 12854,
+      "exportSectionOffset": 12887,
+      "codeSectionOffset": 15915,
+      "expectedGlobalCount": 4,
+      "expectedExportCount": 120,
+      "rendererBodyOffset": 45863,
+      "frameBodyOffset": 987553,
+      "rendererEdits": [
+        [
+          50991,
+          "43 cd cc 4c 3f",
+          "23 05 43 cd cc 4c 3f 23 04 1b"
+        ],
+        [
+          50968,
+          "43 cd cc 0c 40",
+          "23 06 43 cd cc 0c 40 23 04 1b"
+        ],
+        [
+          51012,
+          "43 cd cc 0c 40",
+          "23 06 43 cd cc 0c 40 23 04 1b"
+        ],
+        [
+          51178,
+          "43 00 00 a0 3f",
+          "20 04 2a 02 d0 01 43 00 00 a0 3f 23 04 1b"
+        ]
+      ],
+      "frameEdits": [
+        [
+          1014495,
+          "20 05 20 14 36 02 ec 01",
+          "20 14 45 20 0f 45 71 23 04 71 24 04 20 05 41 02 20 14 23 04 1b 36 02 ec 01"
+        ]
+      ]
+    }
   },
   "health": {
-    "ok": false,
-    "resolvedOffsets": 26,
-    "totalOffsets": 49,
-    "missingOffsets": [
-      "PLAYERS_PTR",
-      "PLAYERS_LEN",
-      "GAME_GRENADE_TAG",
-      "GAME_GRENADE_POWER",
-      "GAME_FIRE_TAG",
-      "GAME_FIRE_YAW",
-      "GAME_FIRE_PITCH",
-      "GAME_FIRE_TS",
-      "GAME_CONTROL_KEYS",
-      "GAME_LAST_NOW_TAG",
-      "GAME_LAST_NOW",
-      "GAME_ACCUM",
-      "PLAYER_STRIDE",
-      "PLAYER_SHOT_CD",
-      "PLAYER_SLOT_TAG",
-      "PLAYER_SHOOTING",
-      "PLAYER_STATE_IDX",
-      "PLAYER_STATE_PTR",
-      "STATE_STRIDE",
-      "STATE_KEYS",
-      "STATE_MOVE_PACKED",
-      "STATE_PENDING",
-      "WEAPON_SPREAD"
-    ],
-    "resolvedPatches": 2,
+    "ok": true,
+    "resolvedOffsets": 55,
+    "totalOffsets": 55,
+    "missingOffsets": [],
+    "resolvedPatches": 4,
     "totalPatches": 4,
-    "missingPatches": [
-      "nativeRay",
-      "wasmPerspective"
-    ],
+    "missingPatches": [],
     "weaponsCount": 8
   }
 }
