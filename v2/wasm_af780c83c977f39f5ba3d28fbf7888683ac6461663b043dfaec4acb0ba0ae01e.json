@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 2,
+  "checksum": "af780c83c977f39f5ba3d28fbf7888683ac6461663b043dfaec4acb0ba0ae01e",
+  "wasmSha256": "af780c83c977f39f5ba3d28fbf7888683ac6461663b043dfaec4acb0ba0ae01e",
+  "wasmSize": 1338636,
+  "buildKey": "af780c83c977",
+  "time": 1798349204608,
+  "offsets": {
+    "GAME_INNER": 8,
+    "PLAYER_SEED": 400,
+    "PLAYER_YAW": 280,
+    "PLAYER_PITCH": 288,
+    "PLAYER_SCALE": 336,
+    "PLAYER_X": 232,
+    "PLAYER_Y": 240,
+    "PLAYER_Z": 248,
+    "PLAYER_DX": 256,
+    "PLAYER_DY": 264,
+    "PLAYER_DZ": 272,
+    "PLAYER_HP": 328,
+    "PLAYER_SHIELD": 524,
+    "PLAYER_WEAPON_IDX": 532,
+    "WEAPON_STRIDE": 96,
+    "WEAPON_GUN_ID": 88,
+    "GAME_LOOK_YAW": 3704,
+    "GAME_LOOK_PITCH": 3712,
+    "GAME_SIM_YAW": 544,
+    "GAME_SIM_PITCH": 552,
+    "GAME_MOVE_PACKED": 3835,
+    "GAME_SIM_MOVE_PACKED": 735,
+    "GAME_MOUSE_INVERT": 3528,
+    "WEAPON_TABLE_ADDR": 1112216,
+    "WEAPON_TABLE_STRIDE": 208,
+    "WEAPON_AUTO_OFF": 203
+  },
+  "weapons": [
+    {
+      "id": 0,
+      "name": "Eggk47",
+      "displayName": "EggK-47",
+      "range": 20,
+      "speed": 1.5,
+      "spreadMin": 0.03,
+      "spreadMax": 0.15,
+      "auto": true
+    },
+    {
+      "id": 1,
+      "name": "DozenGauge",
+      "displayName": "Dozen Gauge",
+      "range": 8,
+      "speed": 1,
+      "spreadMin": 0.13,
+      "spreadMax": 0.16,
+      "auto": false
+    },
+    {
+      "id": 2,
+      "name": "CSG1",
+      "displayName": "CSG-1",
+      "range": 50,
+      "speed": 1.75,
+      "spreadMin": 0.004,
+      "spreadMax": 0.3,
+      "auto": false
+    },
+    {
+      "id": 3,
+      "name": "Cluck9mm",
+      "displayName": "Cluck 9mm",
+      "range": 15,
+      "speed": 1,
+      "spreadMin": 0.035,
+      "spreadMax": 0.15,
+      "auto": false
+    },
+    {
+      "id": 4,
+      "name": "RPEGG",
+      "displayName": "RPEGG",
+      "range": 45,
+      "speed": 0.4,
+      "spreadMin": 0.015,
+      "spreadMax": 0.3,
+      "auto": false
+    },
+    {
+      "id": 5,
+      "name": "SMG",
+      "displayName": "SMEGG",
+      "range": 20,
+      "speed": 1.25,
+      "spreadMin": 0.06,
+      "spreadMax": 0.19,
+      "auto": true
+    },
+    {
+      "id": 6,
+      "name": "M24",
+      "displayName": "M2DZ",
+      "range": 60,
+      "speed": 2,
+      "spreadMin": 0,
+      "spreadMax": 0.35,
+      "auto": false
+    },
+    {
+      "id": 7,
+      "name": "AUG",
+      "displayName": "TriHard",
+      "range": 20,
+      "speed": 1.5,
+      "spreadMin": 0.03,
+      "spreadMax": 0.15,
+      "auto": false
+    }
+  ],
+  "patches": {
+    "occlusionCulling": {
+      "offset": 1019515,
+      "patchOffset": 1019524,
+      "origHex": "41 01 20 03 45 0d 01 1a 41 00 21 08 0c 03 0b",
+      "patchHex": "01"
+    },
+    "fovClamp": {
+      "offset": 1120684,
+      "sites": [
+        {
+          "offset": 1120685,
+          "origHex": "00 00 00 00 00 80 56 40",
+          "patchHex": "00 00 00 00 00 00 64 40"
+        },
+        {
+          "offset": 1120694,
+          "origHex": "00 00 00 00 00 00 4e 40",
+          "patchHex": "00 00 00 00 00 00 14 40"
+        },
+        {
+          "offset": 1120707,
+          "origHex": "00 00 00 00 00 00 4e 40",
+          "patchHex": "00 00 00 00 00 00 14 40"
+        },
+        {
+          "offset": 1120722,
+          "origHex": "00 00 00 00 00 80 56 40",
+          "patchHex": "00 00 00 00 00 00 64 40"
+        }
+      ]
+    },
+    "nativeRay": null,
+    "wasmPerspective": null
+  },
+  "health": {
+    "ok": false,
+    "resolvedOffsets": 26,
+    "totalOffsets": 49,
+    "missingOffsets": [
+      "PLAYERS_PTR",
+      "PLAYERS_LEN",
+      "GAME_GRENADE_TAG",
+      "GAME_GRENADE_POWER",
+      "GAME_FIRE_TAG",
+      "GAME_FIRE_YAW",
+      "GAME_FIRE_PITCH",
+      "GAME_FIRE_TS",
+      "GAME_CONTROL_KEYS",
+      "GAME_LAST_NOW_TAG",
+      "GAME_LAST_NOW",
+      "GAME_ACCUM",
+      "PLAYER_STRIDE",
+      "PLAYER_SHOT_CD",
+      "PLAYER_SLOT_TAG",
+      "PLAYER_SHOOTING",
+      "PLAYER_STATE_IDX",
+      "PLAYER_STATE_PTR",
+      "STATE_STRIDE",
+      "STATE_KEYS",
+      "STATE_MOVE_PACKED",
+      "STATE_PENDING",
+      "WEAPON_SPREAD"
+    ],
+    "resolvedPatches": 2,
+    "totalPatches": 4,
+    "missingPatches": [
+      "nativeRay",
+      "wasmPerspective"
+    ],
+    "weaponsCount": 8
+  }
+}
