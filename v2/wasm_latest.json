@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "checksum": "af780c83c977f39f5ba3d28fbf7888683ac6461663b043dfaec4acb0ba0ae01e",
-  "wasmSha256": "af780c83c977f39f5ba3d28fbf7888683ac6461663b043dfaec4acb0ba0ae01e",
-  "wasmSize": 1338636,
-  "buildKey": "af780c83c977",
-  "time": 1798379911595,
+  "checksum": "25f73d867fcaeb88a05239c9d5e093bfa2b810d1a9083c01b9dd26141208a6cc",
+  "wasmSha256": "25f73d867fcaeb88a05239c9d5e093bfa2b810d1a9083c01b9dd26141208a6cc",
+  "wasmSize": 1338643,
+  "buildKey": "25f73d867fca",
+  "time": 1798749028100,
   "offsets": {
     "GAME_INNER": 8,
     "PLAYER_STRIDE": 632,
@@ -149,31 +149,31 @@
   ],
   "patches": {
     "occlusionCulling": {
-      "offset": 1019515,
-      "patchOffset": 1019524,
+      "offset": 1019522,
+      "patchOffset": 1019531,
       "origHex": "41 01 20 03 45 0d 01 1a 41 00 21 08 0c 03 0b",
       "patchHex": "01"
     },
     "fovClamp": {
-      "offset": 1120684,
+      "offset": 1120691,
       "sites": [
         {
-          "offset": 1120685,
+          "offset": 1120692,
           "origHex": "00 00 00 00 00 80 56 40",
           "patchHex": "00 00 00 00 00 00 64 40"
         },
         {
-          "offset": 1120694,
+          "offset": 1120701,
           "origHex": "00 00 00 00 00 00 4e 40",
           "patchHex": "00 00 00 00 00 00 14 40"
         },
         {
-          "offset": 1120707,
+          "offset": 1120714,
           "origHex": "00 00 00 00 00 00 4e 40",
           "patchHex": "00 00 00 00 00 00 14 40"
         },
         {
-          "offset": 1120722,
+          "offset": 1120729,
           "origHex": "00 00 00 00 00 80 56 40",
           "patchHex": "00 00 00 00 00 00 64 40"
         }
@@ -193,7 +193,7 @@
       "expectedGlobalCount": 4,
       "expectedExportCount": 120,
       "rendererBodyOffset": 45863,
-      "frameBodyOffset": 987553,
+      "frameBodyOffset": 987560,
       "rendererEdits": [
         [
           50991,
@@ -218,7 +218,7 @@
       ],
       "frameEdits": [
         [
-          1014495,
+          1014502,
           "20 05 20 14 36 02 ec 01",
           "20 14 45 20 0f 45 71 23 04 71 24 04 20 05 41 02 20 14 23 04 1b 36 02 ec 01"
         ]
